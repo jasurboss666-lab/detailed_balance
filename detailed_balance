@@ -1,0 +1,38 @@
+balances = [1200, 3400, 560, 7800, 2300, 150, 9800, 4300, 720, 5100]
+
+# 1 Average balance
+average_balance = sum(balances) / len(balances)
+print("Average balance:", average_balance)
+
+# 2 Largest balance
+largest_balance = balances[0]
+
+for b in balances:
+    if b > largest_balance:
+        largest_balance = b
+
+print("Largest balance:", largest_balance)
+
+# 3 Customers with balance greater than 3000
+count = 0
+for b in balances:
+    if b > 3000:
+        count += 1
+
+print("Customers with balance > 3000:", count)
+
+# 4 Balances below average
+print("\nBalances below average:")
+for b in balances:
+    if b < average_balance:
+        print(b)
+
+# 5 Customer classification
+print("\nCustomer classification:")
+for b in balances:
+    if b >= 5000:
+        print(b, " VIP customer")
+    elif b >= 1000:
+        print(b, " Regular customer")
+    else:
+        print(b, " Low balance customer") 
